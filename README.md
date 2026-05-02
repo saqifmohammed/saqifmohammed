@@ -5,7 +5,7 @@
 
 - 🔭 I’m currently working on **Random Projects**
 
-- 🌱 I’m currently learning **Seaborn, SQL, R**
+- 🌱 I’m currently learning **Langchain and RAG**
 
 - 📝 I regularly write articles on [saqifmohammed.medium.com](saqifmohammed.medium.com)
 
