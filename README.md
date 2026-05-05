@@ -7,9 +7,7 @@
 
 - 🌱 I’m currently learning **Langchain and RAG**
 
-- 📝 I regularly write articles on [saqifmohammed.medium.com](saqifmohammed.medium.com)
-
-- 💬 Ask me about **Excel, Python, Tableau, PowerBI, SQL**
+- 📝 I irregularly write articles on [saqifmohammed.medium.com](saqifmohammed.medium.com)
 
 - 📫 Reach out to me @ **saqif.mohammed@gmail.com**
 
