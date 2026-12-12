@@ -5,8 +5,6 @@
 
 - 🔭 I’m currently working on **Random Projects**
 
-- 🌱 I’m currently learning **Langchain and RAG**
-
 - 📝 I irregularly write articles on [saqifmohammed.medium.com](saqifmohammed.medium.com)
 
 - 📫 Reach out to me @ **saqif.mohammed@gmail.com**
